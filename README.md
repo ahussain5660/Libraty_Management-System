@@ -1,4 +1,26 @@
-# Library_Management_system
-Library management system written in python using tkinter library and SQLite database.
-Library Management System is written in python with the help of tkinter library and uses a SQLite database system.
-It is designed with simple user GUI interface with all features required in a LMS.
+# Library Management System
+
+## Project Overview
+A Python-based Library Management System.
+
+## Technologies
+- Python
+- SQLite
+- Tkinter
+- Git and GitHub
+
+## Main Features
+- Book Management
+- Student Management
+- Issue Books
+- Return Books
+- Fine Calculation
+
+## Project Members
+- Member 1: [Your Name]
+- Member 2: [Partner Name]
+
+## How to Run
+1. Install Python.
+2. Open the project folder.
+3. Run: python frontend.py
